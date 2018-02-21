@@ -7,27 +7,28 @@ Modulis skirtas prestashop sistemai pridėti omniva kurjerio ir paštomatų siun
 
 ![](https://mijora.ams3.digitaloceanspaces.com/pr1.PNG)
 
-2. Toliau spaudžiame „Įkelti modulį“ mygtuką
+2. Spauskite mygtuką "Įkelkite modulį".
 
 ![](https://mijora.ams3.digitaloceanspaces.com/pr2.png)
 
-3. Spaudžiame įdiegti
+3. Spauskite mygtuką "Įdiegti".
 
 ![](https://mijora.ams3.digitaloceanspaces.com/pr3.png)
 
-4. Gavome pranešimą, jog modulis sėkmingai įdiegtas. Tuomet yra prašoma įvesti konfiguracijos nustatymus ir užpildyti eilutes. Duomenys lentelėje apačioje.
+4. Gavote pranešimą, jog modulis sėkmingai įdiegtas. Tuomet yra prašoma įvesti konfiguracijos nustatymus ir užpildyti eilutes.
 
 ![](https://mijora.ams3.digitaloceanspaces.com/pr4.png)
 
-5. Toliau spaudžiame kairėje „Pristatymas“ mygtuką.
+5. Toliau spauskite kairėje "Pristatymas" mygtuką.
 
 ![](https://mijora.ams3.digitaloceanspaces.com/pr5.png)
 
-6. Padarome neaktyvią būsena „Courier“ t.y. paspaudžiame ant varnelės „Courier“ eilutėje, būsenos stulpelyje ir rezultate gauname tokį vaizdą.
+6. Parinkite neaktyvią būsena "Courier" t.y. paspauskite ant varnelės "Courier" eilutėje, būsenos stulpelyje ir rezultate turite gauti tokį vaizdą.
 
 ![](https://mijora.ams3.digitaloceanspaces.com/pr6.png)
 
-7. Toliau spaudžiame "Išplėstiniai parametrai" > "Našumas" ir spauskite "Pravalyti kešą/podelį".
+7. Toliau spauskite "Išplėstiniai parametrai" > "Našumas" ir spauskite "Pravalyti kešą/podelį".
 
 ![](https://mijora.ams3.digitaloceanspaces.com/pr9.png)
 
+Modulis paruoštas naudojimui.
