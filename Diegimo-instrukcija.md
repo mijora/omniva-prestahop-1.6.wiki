@@ -1,7 +1,10 @@
 # Omniva Modulio prestashop 1.6 sistemai diegimo ir naudojimosi instrukcijos.
 
+
+
 Modulis skirtas prestashop sistemai pridėti omniva kurjerio ir paštomatų siuntimo galimybes elektroninėje parduotuvėje.
 
+Parsisiuntus modulį iškleisti ZIP archyvą ir pervadinti pagrindinį aplanką į omnivaltshipping, tuomet vėl suarchivuoti į ZIP formatą
 
 1. Prisijungus prie Prestashop administratoriaus zonos spauskite "Moduliai" mygtuką.
 
