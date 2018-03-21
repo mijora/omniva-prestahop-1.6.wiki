@@ -34,4 +34,7 @@ Parsisiuntus modulį iškleisti ZIP archyvą ir pervadinti pagrindinį aplanką 
 
 ![](https://mijora.ams3.digitaloceanspaces.com/pr9.png)
 
+8. Taip pat reikia palikti įjungtą "Overrides".
+![](https://mijora.ams3.digitaloceanspaces.com/Untitled-5.jpg)
+
 Modulis paruoštas naudojimui.
